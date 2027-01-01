@@ -1,0 +1,15 @@
+
+numpy
+pandas
+matplotlib
+scikit-learn
+fastapi
+uvicorn[standard]
+sqlalchemy
+pymysql
+python-dotenv
+pydantic
+joblib
+jupyter
+ipykernel
+pytest
